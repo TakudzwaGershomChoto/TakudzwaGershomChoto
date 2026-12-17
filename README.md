@@ -68,6 +68,7 @@ I'm Takudzwa Choto, a **Blockchain & AI Security Engineer** and a researcher bas
 - **Email:** ctakudzwa95@gmail.com
 - **Email:** chototakudzwa@163.com
 - **GitHub:** https://github.com/TakudzwaChoto
+- **Github:** https://github.com/Gershom-Taku
 
 ---
 
