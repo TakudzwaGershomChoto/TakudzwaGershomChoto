@@ -4,7 +4,7 @@
 
 I'm Takudzwa Choto, a **Blockchain & AI Security Engineer** and a researcher based in Sichuan, China. I work at the intersection of **blockchain infrastructure, cryptography, and AI security** — smart contract development and auditing, Web3 applications, and AI-driven threat detection.
 
-> *As I research, I develop.*
+> *As we research, we develop.*
 
 ---
 
