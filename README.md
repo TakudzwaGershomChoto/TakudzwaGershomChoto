@@ -13,7 +13,7 @@ I'm Takudzwa Choto, a **Blockchain & AI Security Engineer** and a researcher bas
 - **Smart contract security** — auditing (Solidity, Vyper), formal verification (Certora, MythX), fuzzing (Echidna, Slither)
 - **Consensus & cryptography** — PoW/PoS/BFT security, zero-knowledge proofs (SNARKs, zk-STARKs), MPC
 - **AI for security** — adversarial ML, anomaly/fraud detection, NLP for vulnerability analysis
-- **Web3 infrastructure** — DApps, oracles, cross-chain security, private/permissioned chains
+- **Web3 infrastructure** — DApps, oracles, cross-chain security, DEFI, DEX, CEX, private/permissioned chains
 
 ---
 
@@ -58,7 +58,7 @@ I'm Takudzwa Choto, a **Blockchain & AI Security Engineer** and a researcher bas
 |---|---|
 | **dapp-twitter** | Decentralized social DApp — Solidity contracts, React/Next.js, IPFS, MetaMask/WalletConnect |
 | **Water Quality Web3 System** | Hyperledger Fabric network + Solidity/Sepolia + Chainlink oracles + DSM optimization |
-| **Blockchain + Deep Learning Backtesting** | AI–Web3 intersection: blockchain-verified backtesting logs |
+| **Blockchain** | AI–Web3 intersection: blockchain-verified backtesting logs |
 | **AI & Flask Healthcare App** | Applied ML for medical diagnostics |
 
 ---
