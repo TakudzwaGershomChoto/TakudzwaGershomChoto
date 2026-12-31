@@ -39,6 +39,7 @@ I'm Takudzwa Choto, a **Blockchain & AI Security Engineer** and a researcher bas
 
 **Cryptocurrency & Digital Assets — Independent Practitioner** · Dec 2019 – 2022
 - Hands-on Bitcoin transactions and P2P trading on Paxful, wallet management, escrow-based trust mechanisms
+- DEX and CEX platforms
 
 **Researcher** · 2025 – 2028 — Blockchain and AI Security
 
